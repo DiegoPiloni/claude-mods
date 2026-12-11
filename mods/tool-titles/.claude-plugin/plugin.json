@@ -1,0 +1,10 @@
+{
+  "name": "tool-titles",
+  "version": "0.1.0",
+  "description": "Shows a short plain-English title above each tool call in terminal Claude Code, written by Haiku",
+  "types": "./types/index.d.ts",
+  "license": "MIT",
+  "author": {
+    "name": "DiegoPiloni"
+  }
+}

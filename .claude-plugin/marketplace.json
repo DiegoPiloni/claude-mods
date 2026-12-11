@@ -1,0 +1,13 @@
+{
+  "name": "claude-mods",
+  "owner": {
+    "name": "DiegoPiloni"
+  },
+  "plugins": [
+    {
+      "name": "tool-titles",
+      "source": "./mods/tool-titles",
+      "description": "Shows a short plain-English title above each tool call in terminal Claude Code, written by Haiku"
+    }
+  ]
+}
